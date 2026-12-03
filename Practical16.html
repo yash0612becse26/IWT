@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:850px;margin:18px auto;color:#222}
+    /* ---------- Pseudo-classes ---------- */
+    a:link{color:#0b3d91} a:visited{color:purple} a:hover{color:#c62828;text-decoration:underline}
+    a:active{color:orange}
+    input:focus{border:2px solid #0b3d91;background:#eef4ff;outline:none}
+    input{padding:6px;border:2px solid #aab;border-radius:4px}
+    button:hover{background:#c62828} button:disabled{background:#999}
+    button{background:#0b3d91;color:#fff;border:0;padding:8px 18px;border-radius:4px}
+    li:first-child{font-weight:bold} li:last-child{color:#c62828}
+       li:nth-child(even){background:#eef3ff}
+    /* ---------- Pseudo-elements ---------- */
+    p.intro::first-letter{font-size:2.6em;color:#c62828;float:left;line-height:.9;padding-right:6px}
+    p.intro::first-line{font-weight:bold}
+    .quote::before{content:"\201C";font-size:2em;color:#0b3d91}
+    .quote::after{content:"\201D";font-size:2em;color:#0b3d91}
+    .req::after{content:" *";color:red}
+    a[target="_blank"]::after{content:" \2197"}
+    .new::before{content:"NEW";background:#c62828;color:#fff;font-size:11px;padding:2px 6px;
+                  border-radius:3px;margin-right:6px}
+    .tip{position:relative;border-bottom:1px dotted #333;cursor:help}
+    .tip::after{content:attr(data-tip);position:absolute;left:0;top:130%;background:#222;color:#fff;
+                 padding:5px 10px;border-radius:4px;font-size:13px;white-space:nowrap;opacity:0}
+    .tip:hover::after{opacity:1}
+    ::selection{background:#ffeb3b}
+  </style>
+</head>
+<body>
+  <h2>Pseudo-classes and Pseudo-elements</h2>
+  <p class="intro">Cascading Style Sheets let us style elements in special states and even add
+  content without changing the HTML. This paragraph uses ::first-letter and ::first-line.</p>
+  <p class="quote">Practice makes perfect</p>
+  <p><a href="Practical1.html">Visited link</a> | <a href="Practical99.html">Unvisited link</a> |
+     <a href="https://www.chitkara.edu.in" target="_blank">External link</a></p>
+  <p><label class="req" for="u">Username</label> <input id="u" placeholder="Click to focus">
+     <button>Hover me</button> <button disabled>Disabled</button></p>
+  <ul><li>First item (:first-child)</li><li>Second item (even)</li><li>Third item</li>
+       <li>Last item (:last-child)</li></ul>
+  <p class="new">Hostel timings updated</p>
+  <p>Hover here: <span class="tip" data-tip="Created with ::after and attr()">tooltip
+text</span></p>
+</body>
+</html>

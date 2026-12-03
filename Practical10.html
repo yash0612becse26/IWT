@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Student Portal</title>
+<style>
+  body{font-family:Arial,sans-serif;font-size:18px;color:#111;background:#fff;margin:0}
+  .skip{position:absolute;left:-999px;background:#ffeb3b;color:#000;padding:10px 16px;font-weight:bold}
+  .skip:focus{left:10px;top:10px}
+  header{background:#0b3d91;color:#fff;padding:12px 24px}
+  nav ul{list-style:none;display:flex;gap:10px;padding:0;margin:8px 0 0}
+  nav a{color:#fff;padding:6px 10px;display:block}
+  a:focus,input:focus,select:focus,button:focus{outline:4px solid #ffb300;outline-offset:2px}
+  main{max-width:760px;margin:16px auto;padding:0 16px}
+  label{display:block;margin-top:12px;font-weight:bold}
+  input,select{width:100%;padding:8px;font-size:18px;border:2px solid #333}
+  button{margin-top:14px;padding:10px 22px;font-size:18px;background:#0b3d91;color:#fff;border:0}
+  #status{margin-top:12px;padding:10px;background:#e6f4ea;color:#0b5d1e;border:2px solid #0b5d1e}
+  #status:empty{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to main content</a>
+<header role="banner"><h1>Student Portal</h1>
+  <nav aria-label="Main navigation"><ul>
+    <li><a href="#content" aria-current="page">Home</a></li><li><a href="#courses">Courses</a></li>
+    <li><a href="#contact">Contact</a></li></ul></nav></header>
+<main id="content">
+  <img src="img/campus.jpg" alt="Front view of the Chitkara University campus" width="728"
+height="364">
+  <h2 id="courses">Course Enquiry</h2>
+  <form id="f" aria-describedby="help">
+    <p id="help">All fields marked with * are required.</p>
+    <fieldset><legend>Your details</legend>
+       <label for="nm">Full name *</label><input id="nm" name="nm" required autocomplete="name">
+       <label for="em">Email address *</label><input id="em" type="email" required
+autocomplete="email">
+       <label for="cs">Preferred course</label>
+       <select id="cs"><option>B.E. (CSE)</option><option>B.E. (CSE - AI &amp; ML)</option></select>
+    </fieldset>
+    <button type="submit">Send enquiry</button>
+    <div id="status" role="status" aria-live="polite"></div>
+  </form>
+</main>
+</body>
+</html>

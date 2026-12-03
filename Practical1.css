@@ -1,0 +1,9 @@
+body{font-family:Arial,sans-serif;max-width:900px;margin:25px auto;color:#222}
+h1{color:#0b4f9c;border-bottom:3px solid #0b4f9c;padding-bottom:8px}
+.diagram{display:flex;align-items:center;margin:25px 0}
+.node{width:200px;padding:18px;text-align:center;border:2px solid #0b4f9c;
+      border-radius:10px;background:#eaf3ff;font-weight:bold}
+.link{flex:1;text-align:center;color:#c0392b;font-weight:bold}
+.link span{display:block;margin:12px 0}
+#btn{padding:10px 22px;background:#0b4f9c;color:#fff;border:0;border-radius:5px}
+#result{background:#1e1e1e;color:#7cfc98;padding:14px;border-radius:6px}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Client-Server Architecture</title>
+  <link rel="stylesheet" href="Practical1.css">
+</head>
+<body>
+  <h1>Client&ndash;Server Architecture</h1>
+  <div class="diagram">
+    <div class="node">CLIENT<br><small>Web Browser</small></div>
+    <div class="link"><span>HTTP Request &rarr;</span><span>&larr; HTTP Response</span></div>
+    <div class="node"><img src="img/server.png" width="110" alt="Server"><br>SERVER<br><small>Web
+       Server</small></div>
+  </div>
+  <ol>
+    <li>The user types a URL in the browser (client).</li>
+    <li>The browser sends an HTTP GET request to the web server.</li>
+    <li>The server sends back a response: status code, headers and body.</li>
+    <li>The browser renders the HTML and requests CSS, JS and images.</li>
+  </ol>
+  <button id="btn">Send Request</button>
+  <pre id="result">Click the button to send a request to the server...</pre>
+</body>
+</html>

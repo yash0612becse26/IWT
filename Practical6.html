@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#eef2fb}
+    form{width:520px;margin:15px auto;background:#fff;padding:18px 28px;border-radius:8px}
+    h2{text-align:center;color:#0b3d91;margin:0 0 8px}
+       label{display:block;margin-top:8px;font-weight:bold}
+
+input[type=text],input[type=password],input[type=email],select,textarea{width:100%;padding:6px;margi
+       n-top:3px}
+    button{margin-top:12px;padding:8px 20px}
+  </style>
+</head>
+<body>
+<form action="#" method="post">
+  <h2>Student Registration Portal</h2>
+  <label for="name">Full Name</label>
+  <input type="text" id="name" name="name" placeholder="Enter your name">
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" placeholder="you@example.com">
+  <label for="pass">Password</label>
+  <input type="password" id="pass" name="pass">
+  <label>Gender</label>
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female
+  <input type="radio" name="gender" value="other"> Other
+  <label>Interests</label>
+  <input type="checkbox" name="int" value="web"> Web Development
+  <input type="checkbox" name="int" value="ai"> AI/ML
+  <input type="checkbox" name="int" value="sec"> Cyber Security
+  <label for="course">Course</label>
+  <select id="course" name="course">
+    <option>B.E. (CSE)</option><option>B.E. (CSE - AI &amp; ML)</option><option>B.E. (ECE)</option>
+  </select>
+  <label for="addr">Address</label>
+  <textarea id="addr" name="addr" rows="3"></textarea>
+  <button type="submit">Register</button>
+  <button type="reset">Reset</button>
+  <button type="button">Help</button>
+</form>
+</body>
+</html>

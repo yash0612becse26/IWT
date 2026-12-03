@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+<style>
+  :root{--main:#0b3d91;--dark:#07296b;--light:#eaf0ff}
+  *{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f7f9fd}
+  nav{position:sticky;top:0;background:var(--main);display:flex;align-items:center;padding:0 24px}
+  .brand{color:#fff;font-weight:bold;font-size:20px;margin-right:auto}
+  nav a{color:#dbe5ff;padding:16px 14px;text-decoration:none}
+  nav a:hover,nav a.active{background:var(--dark);color:#fff}
+  section{max-width:900px;margin:20px auto;padding:0 16px}
+  .hero{background:var(--light);padding:20px 24px;border-radius:10px}
+  .btn{padding:9px 18px;border:0;border-radius:5px;background:var(--main);color:#fff;cursor:pointer}
+  .btn:hover{background:var(--dark)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .card{background:#fff;border:1px solid #dde;border-radius:8px;padding:6px 14px}
+  label{display:block;margin:10px 0 4px;font-weight:bold}
+  input,textarea{width:100%;padding:8px;border:1px solid #99a;border-radius:4px}
+  .msg{padding:10px 14px;margin-top:12px;border-radius:5px;background:#e3f4e6;color:#1e7e34;
+        border:1px solid #1e7e34}
+  .msg:empty{display:none}
+</style>
+</head>
+<body>
+<nav><span class="brand">Student Portal</span><a class="active" href="#home">Home</a>
+  <a href="#courses">Courses</a><a href="#notices">Notices</a><a href="#feedback">Feedback</a></nav>
+<section id="home" class="hero"><h1>Welcome, Yash Sharma</h1>
+  <p>Roll No. 2610990612 &bull; B.E. (CSE) &bull; Group G-10</p>
+  <button class="btn">View Timetable</button> <button class="btn">Download
+Results</button></section>
+<section id="courses"><h2>My Courses</h2><div class="grid">
+  <div class="card"><h3>IWT</h3><p>Introduction to Web Technologies</p></div>
+  <div class="card"><h3>PIC</h3><p>Programming in C</p></div>
+  <div class="card"><h3>MAT</h3><p>Engineering Mathematics</p></div></div></section>
+<section id="notices"><h2>Notices</h2><ul><li>Practical file submission: next lab</li>
+  <li>TechFest registrations open</li></ul></section>
+<section id="feedback"><h2>Feedback</h2>
+  <form id="fb"><label for="n">Name</label><input id="n" required>
+  <label for="m">Message</label><textarea id="m" rows="3" required></textarea><br><br>
+  <button class="btn">Submit Feedback</button><div id="msg" class="msg"></div></form></section>
+</body>
+</html>

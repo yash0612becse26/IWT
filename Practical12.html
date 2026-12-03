@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; max-width: 850px; margin: 15px auto; }   /*
+       inherited */
+    h1 { color: #0b3d91; }                        /* element selector   */
+    .info { background: #eef3ff; padding: 8px; } /* class selector       */
+    #title { border-bottom: 3px solid orange; }    /* ID selector        */
+    a[href^="https"] { color: green; }             /* attribute selector */
+    input[type="text"] { border: 2px solid #0b3d91; padding: 4px; }
+    ul li a { text-decoration: none; }             /* descendant         */
+    div > p { margin-left: 15px; }                 /* child              */
+    h2 + p { font-weight: bold; }                  /* adjacent sibling   */
+    .card.featured { background: gold; padding: 4px 10px; }    /* combined classes */
+    h3, h4 { color: purple; }                      /* grouping           */
+    p { color: blue; }                             /* specificity: 0-0-1 */
+    .note { color: green; }                        /* specificity: 0-1-0 */
+    #special { color: red; }                       /* specificity: 1-0-0 */
+  </style>
+</head>
+<body>
+  <h1 id="title">Student Profile</h1>
+  <div class="info">
+    <p>Name: Yash Sharma (child selector: indented)</p>
+    <p>Course: B.E. (CSE) &ndash; inherits font and colour from body</p>
+  </div>
+  <h2>Links</h2>
+  <p>Adjacent sibling (bold).</p>
+  <ul><li><a href="https://www.chitkara.edu.in">Chitkara (https &rarr; green)</a></li>
+       <li><a href="profile.html">Local page (default colour)</a></li></ul>
+  <input type="text" value="Attribute selector: text input">
+  <h3>Heading 3</h3><h4>Heading 4 (grouping)</h4>
+  <p class="card featured">Class + class: .card.featured</p>
+  <h2>Specificity</h2>
+  <p>Element selector &rarr; blue</p>
+  <p class="note">Class beats element &rarr; green</p>
+  <p class="note" id="special">ID beats class and element &rarr; red</p>
+</body>
+</html>

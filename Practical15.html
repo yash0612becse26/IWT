@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Times - News Portal</title>
+  <style>
+     :root{--gap:2vw}
+     body{margin:0;font-family:Arial,sans-serif;background:#f1f1f1}
+     header{background:#b71c1c;color:#fff;padding:2vh 5vw;display:flex;
+            justify-content:space-between;align-items:center;flex-wrap:wrap}
+     header h1{margin:0;font-size:calc(1.2rem + 1.5vw)}              /* viewport + rem units */
+     nav a{color:#fff;margin-left:2vw;text-decoration:none}
+     .hero{height:38vh;background:url(img/news1.jpg) center/cover;color:#fff;
+           display:flex;align-items:flex-end;padding:3vw}
+     .hero h2{margin:0;font-size:3.5vw;background:rgba(0,0,0,.55);padding:.4em .8em}
+     .news{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);padding:var(--gap) 5vw}
+     article{background:#fff;border-radius:6px;overflow:hidden}
+     article img{width:100%;display:block} article div{padding:1em}
+     article h3{margin:0 0 .4em;font-size:1.1rem} article p{margin:0;font-size:.9rem;color:#555}
+     @media (max-width:992px){ .news{grid-template-columns:repeat(2,1fr)} .hero h2{font-size:5vw} }
+     @media (max-width:600px){ .news{grid-template-columns:1fr} .hero h2{font-size:6.5vw}
+                               header{flex-direction:column} nav a{margin:0 8px} }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Times</h1><nav><a href="#">Home</a><a href="#">Campus</a><a
+href="#">Sports</a><a
+     href="#">Events</a></nav></header>
+  <div class="hero"><h2>New AI Lab opens at the CSE Department</h2></div>
+  <main class="news">
+     <article><img src="img/news1.jpg" alt=""><div><h3>AI Lab Opens</h3><p>State-of-the-art lab with
+GPU
+       servers.</p></div></article>
+     <article><img src="img/news2.jpg" alt=""><div><h3>Campus Placements</h3><p>Top companies visit
+for
+       the 2026 batch.</p></div></article>
+     <article><img src="img/news3.jpg" alt=""><div><h3>Sports Meet</h3><p>Annual sports meet starts
+next
+       Monday.</p></div></article>
+     <article><img src="img/news2.jpg" alt=""><div><h3>Hackathon Winners</h3><p>Team Code Ninjas wins
+       the 24-hour hackathon.</p></div></article>
+     <article><img src="img/news3.jpg" alt=""><div><h3>Library Hours</h3><p>The library will stay
+open
+       till midnight.</p></div></article>
+     <article><img src="img/news1.jpg" alt=""><div><h3>Alumni Meet</h3><p>Alumni return to campus
+this
+       December.</p></div></article>
+  </main>
+</body>
+</html>

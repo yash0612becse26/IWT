@@ -1,0 +1,38 @@
+<!DOCTYPE html>                                    <!-- FIX 1: DOCTYPE was missing -->
+<html lang="en">                                   <!-- FIX 2: lang attribute added -->
+<head>
+   <meta charset="UTF-8">                          <!-- FIX 3: charset + viewport meta added -->
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Chitkara College</title>
+   <style>                                         /* FIX 4: wrong external CSS link removed */
+     body{font-family:Arial,sans-serif;margin:0}
+     .banner{background:#0b3d91;color:#fff;padding:20px} /* FIX 5: colour -> color, "20 px" -> 20px
+*/
+     .nav{list-style:none;margin:0;padding:0}
+     .nav li{display:inline-block;margin-right:15px}      /* FIX 6: missing closing brace added */
+     .nav a{color:#fff}
+     .wrap{overflow:hidden}                               /* FIX 7: clearfix for floated columns */
+     .content{width:55%;float:left;margin:10px}
+     .content img{max-width:100%}
+     .side{width:35%;float:right;background:#ffe9a8;padding:10px;margin:10px}
+   </style>
+</head>
+<body>
+   <div class="banner">
+     <h1>Chitkara College</h1>
+     <ul class="nav">                                <!-- FIX 8: unclosed <li> and <div> fixed -->
+       <li><a href="about.html">About</a></li>       <!-- FIX 9: abuot.html -> about.html -->
+       <li><a href="courses.html">Courses</a></li>
+     </ul>
+   </div>
+   <div class="wrap">
+     <div class="content">
+       <img src="img/campus.jpg" alt="College campus" width="400"> <!-- FIX 10: path and alt fixed
+-->
+       <h2>Welcome</h2>
+       <p>Chitkara College offers programs in engineering and technology.</p>
+     </div>
+     <div class="side"><h3>Notices</h3><p>Admissions open for 2026.</p></div>
+   </div>
+</body>
+</html>

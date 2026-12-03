@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 | Event Page (optimised)</title>
+  <link rel="preload" as="image" href="img/hero-1200.webp" type="image/webp">    <!-- load hero first
+-->
+  <style>                                     /* small critical CSS inlined: no extra request */
+    body{margin:0;font-family:Arial,sans-serif} .hero{position:relative}
+    .hero img{width:100%;height:auto;display:block}
+    .hero h1{position:absolute;left:5%;bottom:5%;color:#fff;margin:0;font-size:clamp(1.5rem,5vw,3.5rem)}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding:20px
+       }
+    .gallery img{width:100%;height:auto;border-radius:8px}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <picture>                                 <!-- right-sized image for each screen -->
+       <source media="(max-width:600px)" srcset="img/hero-600.webp" type="image/webp">
+       <source srcset="img/hero-1200.webp" type="image/webp">
+       <img src="img/hero_large.jpg" width="1200" height="650" alt="TechFest 2026"
+fetchpriority="high">
+    </picture>
+    <h1>TechFest 2026</h1>
+  </header>
+  <section class="gallery">                   <!-- WebP + width/height + lazy loading -->
+    <img src="img/gallery1-600.webp" width="600" height="360" loading="lazy" alt="Moment 1">
+    <img src="img/gallery2-600.webp" width="600" height="360" loading="lazy" alt="Moment 2">
+    <img src="img/gallery3-600.webp" width="600" height="360" loading="lazy" alt="Moment 3">
+  </section>
+  <!-- Results: images 5.5 MB (JPEG, original size) -> about 30 kB (WebP, resized, lazy) -->
+</body>
+</html>

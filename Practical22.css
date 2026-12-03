@@ -1,0 +1,4 @@
+body{margin:0;font-family:Arial,sans-serif;color:#222;text-align:center}
+header{background:#0b3d91;color:#fff;padding:22px} header h1{margin:0}
+main{max-width:800px;margin:20px auto;padding:0 16px} main img{max-width:100%;border-radius:8px}
+footer{background:#222;color:#ccc;padding:12px;margin-top:20px}
